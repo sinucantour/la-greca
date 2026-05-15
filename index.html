@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="La Greca - Chocolate criollo y café artesanal premium colombiano. Productos artesanales de Córdoba con ingredientes autóctonos 100% naturales.">
+    <meta name="keywords" content="chocolate criollo, café artesanal, Colombia, Córdoba, productos premium, café premium, chocolate artesanal">
+    <meta name="author" content="La Greca">
+    <meta name="theme-color" content="#6f4e37">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://lagreca.com/">
+    
+    <!-- DNS Prefetch -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:title" content="La Greca - Chocolate Criollo y Café Artesanal Premium de Colombia">
+    <meta property="og:description" content="Chocolate criollo y café artesanal premium colombiano. Productos artesanales de Córdoba con ingredientes autóctonos 100% naturales.">
+    <meta property="og:image" content="img/logo.jpeg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="La Greca">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <title>La Greca - Chocolate Criollo y Café Artesanal Premium de Colombia | Tienda Online</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <!-- AOS -->
+    <link rel="preload" href="https://unpkg.com/aos@2.3.1/dist/aos.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"></noscript>
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preload banner -->
+    <link rel="preload" href="img/banner.jpeg" as="image">
+    
+    <style>
+        body { opacity: 0; transition: opacity 0.15s ease; }
+        body.loaded { opacity: 1; }
+    </style>
+    <script>document.documentElement.className='js';</script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "La Greca",
+        "description": "Chocolate criollo y café artesanal premium de Córdoba, Colombia",
+        "url": "https://lagreca.com",
+        "logo": "img/logo.jpeg",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Montería",
+            "addressRegion": "Córdoba",
+            "addressCountry": "CO"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+57-3212215950",
+            "contactType": "customer service",
+            "availableLanguage": ["Spanish"]
+        },
+        "sameAs": [
+            "https://wa.me/573212215950"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <div class="logo">
+                <img src="img/logo.jpeg" alt="La Greca" class="logo-img" width="50" height="50">
+                <span>La Greca</span>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#sobre-nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#productos" class="nav-link">Productos</a></li>
+                <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                <li><a href="#region" class="nav-link">Región</a></li>
+                <li><a href="#preparacion" class="nav-link">Preparación</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="carrito-btn" id="carritoBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== BANNER ========== -->
+    <section class="banner" id="inicio">
+        <div class="banner-container">
+            <div class="banner-info fade-in" data-aos="fade-right" data-aos-duration="1000">
+                <div class="banner-badge" id="bannerBadge">🇨🇴 100% Artesanal Colombiano</div>
+                <h1 class="banner-title" id="bannerTitle">La Greca</h1>
+                <p class="banner-subtitle" id="bannerSubtitle">Tradición Artesanal Colombiana en Cada Sorbo y Bocado</p>
+                <p class="banner-description" id="bannerDescription">Chocolate criollo y café premium elaborados artesanalmente con ingredientes autóctonos de Córdoba.</p>
+                
+                <div class="banner-features" id="bannerFeatures">
+                    <span class="feature-tag">🌿 Sin Aditivos</span>
+                    <span class="feature-tag">☕ Café Premium</span>
+                    <span class="feature-tag">🍫 Chocolate Criollo</span>
+                </div>
+                
+                <div class="banner-buttons" id="bannerButtons">
+                    <a href="https://wa.me/573212215950?text=Hola%20La%20Greca%20%F0%9F%91%8B%2C%20quisiera%20conocer%20m%C3%A1s%20sobre%20sus%20productos" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> Contactar
+                    </a>
+                    <button class="btn btn-secondary" onclick="document.getElementById('productos').scrollIntoView({behavior: 'smooth'})">
+                        Ver Productos
+                    </button>
+                </div>
+            </div>
+            
+            <div class="banner-slider" data-aos="fade-left" data-aos-duration="1000">
+                <div class="slider-wrapper">
+                    <div class="slide-item active">
+                        <img src="img/banner.jpeg" alt="La Greca - Chocolate Criollo y Café Artesanal" loading="eager">
+                    </div>
+                    <div class="slide-item">
+                        <img src="img/banner1.jpeg" alt="Café artesanal premium de Colombia">
+                    </div>
+                    <div class="slide-item">
+                        <img src="img/banner 3.jpeg" alt="Chocolate criollo tradicional colombiano">
+                    </div>
+                </div>
+                <button class="slider-arrow slider-prev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-arrow slider-next" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+                <div class="slider-indicators">
+                    <span class="indicator active" data-index="0"></span>
+                    <span class="indicator" data-index="1"></span>
+                    <span class="indicator" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOBRE NOSOTROS ========== -->
+    <section class="sobre-nosotros" id="sobre-nosotros">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">🏠 Sobre La Greca</h2>
+            
+            <div class="sobre-content" data-aos="fade-up" data-aos-delay="100">
+                <div class="sobre-card sobre-card-historia">
+                    <div class="sobre-card-header">
+                        <span class="sobre-card-icon">📖</span>
+                        <h3>Nuestra Historia</h3>
+                    </div>
+                    <p>En La Greca, cada producto cuenta la historia de Córdoba, Colombia. Somos un emprendimiento artesanal dedicado a preservar y compartir la tradición culinaria colombiana a través del chocolate criollo y el café de la más alta calidad.</p>
+                    <p>Con dedicación y pasión, elaboramos cada lote con ingredientes autóctonos seleccionados cuidadosamente, sin comprometer jamás la autenticidad y la esencia de nuestros productos.</p>
+                </div>
+                
+                <div class="sobre-card sobre-card-vision">
+                    <div class="sobre-card-header">
+                        <span class="sobre-card-icon">🎯</span>
+                        <h3>Nuestra Visión</h3>
+                    </div>
+                    <p>Ser reconocidos como el emprendimiento artesanal colombiano líder en la elaboración de chocolate criollo y café premium, llevando el sabor auténtico de Córdoba a cada rincón de Colombia y el mundo, manteniendo vivas las tradiciones ancestrales.</p>
+                </div>
+                
+                <div class="sobre-card sobre-card-mision">
+                    <div class="sobre-card-header">
+                        <span class="sobre-card-icon">💪</span>
+                        <h3>Nuestra Misión</h3>
+                    </div>
+                    <p>Elaborar productos artesanales de la más alta calidad utilizando ingredientes autóctonos de Córdoba, preservando las técnicas tradicionales colombianas, apoyando a los productores locales y ofreciendo una experiencia única de sabor que conecta a las personas con la riqueza cultural de nuestra región.</p>
+                </div>
+                
+                <div class="sobre-image">
+                    <img src="img/WhatsApp-Image-2026-05-15-at-03.56.20-_1_.webp" alt="Proceso artesanal de La Greca" loading="lazy">
+                </div>
+                
+                <div class="sobre-card sobre-card-objetivos">
+                    <div class="sobre-card-header">
+                        <span class="sobre-card-icon">✅</span>
+                        <h3>Nuestros Objetivos</h3>
+                    </div>
+                    <div class="sobre-card-list">
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Calidad:</strong> Mantener los más altos estándares en cada producto</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Tradición:</strong> Preservar las recetas ancestrales cordobesas</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Comunidad:</strong> Apoyar a los agricultores locales de Córdoba</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Crecimiento:</strong> Expandir nuestra presencia a nivel nacional e internacional</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Innovación:</strong> Innovar sin perder la esencia artesanal</div>
+                    </div>
+                </div>
+                
+                <div class="sobre-card sobre-card-filosofia">
+                    <div class="sobre-card-header">
+                        <span class="sobre-card-icon">💚</span>
+                        <h3>Nuestra Filosofía</h3>
+                    </div>
+                    <p>Creemos en el poder de lo artesanal. En un mundo industrializado, cada producto de La Greca es una declaración de principios: respeto por la tierra, compromiso con la tradición y amor por el oficio. No solo vendemos café y chocolate, compartimos un pedazo de la cultura cordobesa. Cada bocado, cada sorbo, es una invitación a conocer la verdadera Colombia.</p>
+                </div>
+                
+                <div class="sobre-card sobre-card-valores">
+                    <div class="sobre-card-header">
+                        <span class="sobre-card-icon">🏆</span>
+                        <h3>Nuestros Valores</h3>
+                    </div>
+                    <div class="sobre-card-list">
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Autenticidad:</strong> Mantenemos la tradición artesanal</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Calidad Premium:</strong> Solo ingredientes de la mejor calidad</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Sostenibilidad:</strong> Respetamos el medio ambiente</div>
+                        <div class="sobre-list-item"><span class="list-check">✓</span> <strong>Pasión:</strong> Amor en cada producto</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BENEFICIOS ========== -->
+    <section class="beneficios" id="beneficios">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">✨ Beneficios de Nuestros Productos</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Descubre por qué nuestros productos son buenos para ti 🌱</p>
+            
+            <div class="beneficios-grid" data-aos="fade-up" data-aos-delay="100">
+                <!-- BENEFICIOS DEL CAFÉ -->
+                <div class="beneficio-card">
+                    <div class="beneficio-card-top">
+                        <div class="beneficio-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <h3>☕ Café Artesanal Premium</h3>
+                    </div>
+                    <div class="beneficio-content">
+                        <ul class="beneficio-lista">
+                            <li><span class="beneficio-tag">💪</span> <strong>Energía Natural</strong><span class="beneficio-desc">Cafeína pura sin aditivos</span></li>
+                            <li><span class="beneficio-tag">🧠</span> <strong>Mejora la Concentración</strong><span class="beneficio-desc">Ideal para trabajo y estudio</span></li>
+                            <li><span class="beneficio-tag">🛡️</span> <strong>Antioxidantes</strong><span class="beneficio-desc">Protege las células del cuerpo</span></li>
+                            <li><span class="beneficio-tag">❤️</span> <strong>Cardioprotector</strong><span class="beneficio-desc">Regula la presión arterial</span></li>
+                            <li><span class="beneficio-tag">🔥</span> <strong>Acelera el Metabolismo</strong><span class="beneficio-desc">Ayuda en la digestión</span></li>
+                            <li><span class="beneficio-tag">🌿</span> <strong>100% Natural</strong><span class="beneficio-desc">Sin conservantes ni aditivos</span></li>
+                            <li><span class="beneficio-tag">🏆</span> <strong>Sabor Excepcional</strong><span class="beneficio-desc">Tostión artesanal cuidada</span></li>
+                            <li><span class="beneficio-tag">💎</span> <strong>Rico en Nutrientes</strong><span class="beneficio-desc">Potasio, magnesio y minerales</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- BENEFICIOS DEL CHOCOLATE -->
+                <div class="beneficio-card">
+                    <div class="beneficio-card-top">
+                        <div class="beneficio-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>🍫 Chocolate Criollo Tradicional</h3>
+                    </div>
+                    <div class="beneficio-content">
+                        <ul class="beneficio-lista">
+                            <li><span class="beneficio-tag">🍫</span> <strong>Cacao Puro</strong><span class="beneficio-desc">Polifenoles y flavonoides antioxidantes</span></li>
+                            <li><span class="beneficio-tag">😊</span> <strong>Mejora el Ánimo</strong><span class="beneficio-desc">Aumenta serotonina natural</span></li>
+                            <li><span class="beneficio-tag">❤️</span> <strong>Salud Cardiovascular</strong><span class="beneficio-desc">Mejora la circulación sanguínea</span></li>
+                            <li><span class="beneficio-tag">🫘</span> <strong>Panela Pura</strong><span class="beneficio-desc">Energía sin refinación</span></li>
+                            <li><span class="beneficio-tag">🌿</span> <strong>Especias Medicinales</strong><span class="beneficio-desc">Nuez moscada y clavo digestivos</span></li>
+                            <li><span class="beneficio-tag">🫃</span> <strong>Ayuda Digestiva</strong><span class="beneficio-desc">Maíz cariaco facilita la digestión</span></li>
+                            <li><span class="beneficio-tag">📜</span> <strong>Receta Ancestral</strong><span class="beneficio-desc">Ingredientes autóctonos de Córdoba</span></li>
+                            <li><span class="beneficio-tag">🌈</span> <strong>Antidepresivo Natural</strong><span class="beneficio-desc">Feniletilamina que estimula el bienestar</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="beneficios-extra" data-aos="fade-up" data-aos-delay="200">
+                <h3>🌟 ¿Por Qué Elegir La Greca?</h3>
+                <div class="extra-grid">
+                    <div class="extra-item">
+                        <div class="extra-icon">🧑‍🍳</div>
+                        <h4>100% Artesanal</h4>
+                        <p>Elaboración manual con técnicas tradicionales colombianas</p>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">🌱</div>
+                        <h4>Ingredientes Naturales</h4>
+                        <p>Sin aditivos, conservantes ni químicos dañinos</p>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">🏆</div>
+                        <h4>Calidad Premium</h4>
+                        <p>Selección cuidadosa de cada ingrediente</p>
+                    </div>
+                    <div class="extra-item">
+                        <div class="extra-icon">🌎</div>
+                        <h4>Tradición Cordobesa</h4>
+                        <p>Recetas autóctonas de Córdoba, Colombia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="productos" id="productos">
+        <div class="container">
+            <div class="shop-header" data-aos="fade-up">
+                <div class="shop-header-top">
+                    <h2 class="section-title">🛒 Tienda La Greca</h2>
+                    <span class="shop-count">4 productos</span>
+                </div>
+                <p class="section-subtitle">Encuentra el sabor auténtico de Córdoba 🇨🇴</p>
+                <div class="shop-categories">
+                    <span class="shop-cat active">Todos</span>
+                    <span class="shop-cat">☕ Cafés</span>
+                    <span class="shop-cat">🍫 Chocolates</span>
+                </div>
+            </div>
+            
+            <div class="productos-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- CHOCOLATE CRIOLLO TRADICIONAL -->
+                <div class="producto-card" data-categoria="chocolate">
+                    <div class="producto-imagen">
+                        <img src="img/WhatsApp-Image-2026-05-15-at-03.56.25.webp" alt="Chocolate Criollo Tradicional de Córdoba" loading="lazy">
+                        <span class="producto-badge">Artesanal</span>
+                        <button class="producto-quickview" onclick="agregarAlCarrito(this)" title="Agregar al carrito">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                    <div class="producto-info">
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(12)</span>
+                        </div>
+                        <h3>Chocolate Criollo Tradicional</h3>
+                        <p class="producto-descripcion">Cacao puro, panela, nuez moscada, clavito y maíz cariaco. Receta autóctona de Córdoba.</p>
+                        <div class="producto-precio" data-precio="18000">
+                            <span class="precio-actual">$18.000</span>
+                            <span class="precio-etiqueta">COP</span>
+                        </div>
+                        <div class="producto-actions">
+                            <div class="producto-cantidad">
+                                <button class="cantidad-btn" onclick="decrementarCantidad(this)">−</button>
+                                <input type="number" class="cantidad-input" value="1" min="1">
+                                <button class="cantidad-btn" onclick="incrementarCantidad(this)">+</button>
+                            </div>
+                            <button class="btn-add-carrito" onclick="agregarAlCarrito(this)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CAFÉ TOSTIÓN SUAVE -->
+                <div class="producto-card" data-categoria="cafe">
+                    <div class="producto-imagen">
+                        <img src="img/WhatsApp-Image-2026-05-15-at-03.56.26.webp" alt="Café Tostión Suave" loading="lazy">
+                        <span class="producto-badge producto-badge-premium">Premium</span>
+                        <span class="producto-tag">Más vendido</span>
+                        <button class="producto-quickview" onclick="agregarAlCarrito(this)" title="Agregar al carrito">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                    <div class="producto-info">
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(24)</span>
+                        </div>
+                        <h3>Café Tostión Suave</h3>
+                        <p class="producto-descripcion">Sabor delicado, cuerpo ligero. Notas florales y frutales sutiles.</p>
+                        <div class="producto-opciones-row">
+                            <select class="producto-select peso-select" onchange="actualizarPrecioProducto(this)">
+                                <option value="500g" data-precio="22000">500g</option>
+                                <option value="250g" data-precio="11000">250g</option>
+                            </select>
+                            <select class="producto-select molido-select">
+                                <option value="grano">En Grano</option>
+                                <option value="molido">Molido</option>
+                            </select>
+                        </div>
+                        <div class="producto-precio" data-precio="22000">
+                            <span class="precio-actual">$22.000</span>
+                            <span class="precio-etiqueta">COP</span>
+                            <span class="precio-envio">🚚 Envío gratis</span>
+                        </div>
+                        <div class="producto-actions">
+                            <div class="producto-cantidad">
+                                <button class="cantidad-btn" onclick="decrementarCantidad(this)">−</button>
+                                <input type="number" class="cantidad-input" value="1" min="1">
+                                <button class="cantidad-btn" onclick="incrementarCantidad(this)">+</button>
+                            </div>
+                            <button class="btn-add-carrito" onclick="agregarAlCarrito(this)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CAFÉ TOSTIÓN MEDIA -->
+                <div class="producto-card" data-categoria="cafe">
+                    <div class="producto-imagen">
+                        <img src="img/WhatsApp-Image-2026-05-15-at-03.56.26-_1_.webp" alt="Café Tostión Media" loading="lazy">
+                        <span class="producto-badge producto-badge-premium">Premium</span>
+                        <button class="producto-quickview" onclick="agregarAlCarrito(this)" title="Agregar al carrito">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                    <div class="producto-info">
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(18)</span>
+                        </div>
+                        <h3>Café Tostión Media</h3>
+                        <p class="producto-descripcion">Equilibrio perfecto. Notas chocolate, caramelo y acidez balanceada.</p>
+                        <div class="producto-opciones-row">
+                            <select class="producto-select peso-select" onchange="actualizarPrecioProducto(this)">
+                                <option value="500g" data-precio="22000">500g</option>
+                                <option value="250g" data-precio="11000">250g</option>
+                            </select>
+                            <select class="producto-select molido-select">
+                                <option value="grano">En Grano</option>
+                                <option value="molido">Molido</option>
+                            </select>
+                        </div>
+                        <div class="producto-precio" data-precio="22000">
+                            <span class="precio-actual">$22.000</span>
+                            <span class="precio-etiqueta">COP</span>
+                        </div>
+                        <div class="producto-actions">
+                            <div class="producto-cantidad">
+                                <button class="cantidad-btn" onclick="decrementarCantidad(this)">−</button>
+                                <input type="number" class="cantidad-input" value="1" min="1">
+                                <button class="cantidad-btn" onclick="incrementarCantidad(this)">+</button>
+                            </div>
+                            <button class="btn-add-carrito" onclick="agregarAlCarrito(this)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CAFÉ TOSTIÓN OSCURA -->
+                <div class="producto-card" data-categoria="cafe">
+                    <div class="producto-imagen">
+                        <img src="img/WhatsApp-Image-2026-05-15-at-03.56.20.webp" alt="Café Tostión Oscura" loading="lazy">
+                        <span class="producto-badge producto-badge-premium">Premium</span>
+                        <button class="producto-quickview" onclick="agregarAlCarrito(this)" title="Agregar al carrito">
+                            <i class="fas fa-cart-plus"></i>
+                        </button>
+                    </div>
+                    <div class="producto-info">
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(15)</span>
+                        </div>
+                        <h3>Café Tostión Oscura</h3>
+                        <p class="producto-descripcion">Sabor intenso y robusto. Notas profundas de chocolate y especia.</p>
+                        <div class="producto-opciones-row">
+                            <select class="producto-select peso-select" onchange="actualizarPrecioProducto(this)">
+                                <option value="500g" data-precio="24000">500g</option>
+                                <option value="250g" data-precio="12000">250g</option>
+                            </select>
+                            <select class="producto-select molido-select">
+                                <option value="grano">En Grano</option>
+                                <option value="molido">Molido</option>
+                            </select>
+                        </div>
+                        <div class="producto-precio" data-precio="24000">
+                            <span class="precio-actual">$24.000</span>
+                            <span class="precio-etiqueta">COP</span>
+                        </div>
+                        <div class="producto-actions">
+                            <div class="producto-cantidad">
+                                <button class="cantidad-btn" onclick="decrementarCantidad(this)">−</button>
+                                <input type="number" class="cantidad-input" value="1" min="1">
+                                <button class="cantidad-btn" onclick="incrementarCantidad(this)">+</button>
+                            </div>
+                            <button class="btn-add-carrito" onclick="agregarAlCarrito(this)">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROCESO ARTESANAL ========== -->
+    <section class="proceso" id="proceso">
+        <div class="container">
+            <div class="proceso-header" data-aos="fade-up">
+                <h2 class="section-title">Nuestro Proceso Artesanal</h2>
+                <p class="section-subtitle">Del campo cordobés a tu mesa, cada etapa es cuidada al detalle</p>
+            </div>
+            
+            <div class="proceso-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="proceso-card">
+                    <div class="proceso-card-number">01</div>
+                    <div class="proceso-card-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Selección</h3>
+                    <p>Escogemos los mejores granos de cacao y café directamente de productores locales de Córdoba.</p>
+                </div>
+                <div class="proceso-card">
+                    <div class="proceso-card-number">02</div>
+                    <div class="proceso-card-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Tueste Artesanal</h3>
+                    <p>Tostión cuidadosa que resalta los sabores únicos de cada grano, respetando los tiempos tradicionales.</p>
+                </div>
+                <div class="proceso-card">
+                    <div class="proceso-card-number">03</div>
+                    <div class="proceso-card-icon">
+                        <i class="fas fa-mortar-pestle"></i>
+                    </div>
+                    <h3>Elaboración</h3>
+                    <p>Preparación artesanal con ingredientes autóctonos siguiendo recetas ancestrales de la región.</p>
+                </div>
+                <div class="proceso-card">
+                    <div class="proceso-card-number">04</div>
+                    <div class="proceso-card-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Empaque</h3>
+                    <p>Empacado artesanalmente para preservar la frescura, el aroma y el sabor de cada producto.</p>
+                </div>
+            </div>
+
+            <div class="proceso-videos-section" data-aos="fade-up" data-aos-delay="150">
+                <div class="videos-header">
+                    <span class="videos-badge">Produto Final</span>
+                    <h3>Nuestros productos en acción</h3>
+                    <p>Así se disfruta el verdadero sabor de Córdoba</p>
+                </div>
+                <div class="videos-grid">
+                    <div class="proceso-video-card">
+                        <video src="img/WhatsApp Video 2026-05-15 at 03.56.25.mp4" controls preload="metadata"></video>
+                        <div class="video-info">
+                            <i class="fas fa-coffee"></i>
+                            <h4>Café Artesanal</h4>
+                            <p>Nuestro café recién preparado, con el aroma y sabor que solo una tostión artesanal puede ofrecer.</p>
+                        </div>
+                    </div>
+                    <div class="proceso-video-card">
+                        <video src="img/WhatsApp Video 2026-05-15 at 03.56.30.mp4" controls preload="metadata"></video>
+                        <div class="video-info">
+                            <i class="fas fa-mug-hot"></i>
+                            <h4>Chocolate Criollo</h4>
+                            <p>El chocolate tradicional cordobés, preparado con la receta ancestral que hemos preservado por generaciones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CARRITO MODAL ========== -->
+    <div class="carrito-modal" id="carritoModal">
+        <div class="carrito-modal-content">
+            <div class="carrito-header">
+                <h2>Tu Carrito</h2>
+                <button class="close-btn" onclick="cerrarCarrito()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="carrito-items" id="carritoItems">
+                <p class="carrito-vacio">Tu carrito está vacío</p>
+            </div>
+            
+            <div class="carrito-resumen" id="carritoResumen" style="display: none;">
+                <div class="resumen-fila">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0</span>
+                </div>
+                <div class="resumen-fila">
+                    <span>Envío:</span>
+                    <span id="envio">$0</span>
+                </div>
+                <div class="resumen-fila total">
+                    <span>Total:</span>
+                    <span id="total">$0</span>
+                </div>
+                
+                <button class="btn btn-primary btn-block" onclick="finalizarPedido()">
+                    <i class="fab fa-whatsapp"></i> Finalizar Pedido
+                </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+            </div>
+
+    <!-- ========== NUESTRA REGIÓN ========== -->
+    <section class="region" id="region">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">🌿 Nuestra Región: Córdoba, Colombia</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Tierra de cacao, café y tradición artesanal ☀️</p>
+            
+            <div class="region-layout" data-aos="fade-up" data-aos-delay="200">
+                <div class="region-image">
+                    <img src="img/WhatsApp-Image-2026-05-15-at-17.00.47.webp" alt="Región de Córdoba, Colombia" loading="lazy">
+                </div>
+                <div class="region-cards">
+                    <div class="region-card">
+                        <div class="region-card-header">
+                            <span class="region-card-icon">🌿</span>
+                            <h3>El Corazón del Cacao Colombiano</h3>
+                        </div>
+                        <p>Córdoba, ubicada en la región Caribe de Colombia, es reconocida por su clima tropical privilegiado y sus suelos fértiles que producen algunos de los mejores cacaos y cafés del país.</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <div class="region-card-header">
+                            <span class="region-card-icon">☀️</span>
+                            <h3>Clima Ideal</h3>
+                        </div>
+                        <p>Con temperaturas que oscilan entre 25°C y 35°C durante todo el año, Córdoba ofrece las condiciones perfectas para el cultivo de cacao criollo y café de altura. La humedad natural y las lluvias regulares garantizan granos de calidad excepcional.</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <div class="region-card-header">
+                            <span class="region-card-icon">🏔️</span>
+                            <h3>Tradición Ancestral</h3>
+                        </div>
+                        <p>Los agricultores cordobeses han preservado técnicas de cultivo y procesamiento transmitidas de generación en generación. Cada grano de cacao y café lleva consigo siglos de conocimiento y dedicación.</p>
+                    </div>
+                    
+                    <div class="region-card">
+                        <div class="region-card-header">
+                            <span class="region-card-icon">🌱</span>
+                            <h3>Compromiso con la Tierra</h3>
+                        </div>
+                        <p>Trabajamos directamente con productores locales que practican agricultura sostenible, respetando los ecosistemas naturales y garantizando un comercio justo para las comunidades rurales.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tiendas-section" data-aos="fade-up" data-aos-delay="250">
+                <div class="tiendas-badge">📍 Ubícanos</div>
+                <h3 class="tiendas-title">Nuestras Tiendas Físicas</h3>
+                <p class="tiendas-subtitle">Visítanos en Montería y vive la experiencia La Greca en persona</p>
+                <div class="tiendas-grid">
+                    <div class="tienda-card">
+                        <div class="tienda-icon">🏪</div>
+                        <h4>Tienda Centro</h4>
+                        <p class="tienda-direccion">Calle 25 # 3-15, Centro</p>
+                        <p class="tienda-info">Montería, Córdoba</p>
+                        <a href="https://wa.me/573212215950" target="_blank" class="tienda-whatsapp">
+                            <i class="fab fa-whatsapp"></i> +57 321 2215950
+                        </a>
+                    </div>
+                    <div class="tienda-card">
+                        <div class="tienda-icon">🏪</div>
+                        <h4>Tienda Norte</h4>
+                        <p class="tienda-direccion">Cra 10 # 72-40, Zona Norte</p>
+                        <p class="tienda-info">Montería, Córdoba</p>
+                        <a href="https://wa.me/573212215950" target="_blank" class="tienda-whatsapp">
+                            <i class="fab fa-whatsapp"></i> +57 321 2215950
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TIPS DE PREPARACIÓN ========== -->
+    <section class="preparacion" id="preparacion">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">☕ Tips de Preparación</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Aprende a disfrutar al máximo nuestros productos artesanales</p>
+            
+            <div class="preparacion-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="preparacion-card">
+                    <div class="preparacion-card-top">
+                        <span class="preparacion-emoji">☕</span>
+                        <h3>Café Perfecto</h3>
+                    </div>
+                    <p class="preparacion-desc">Sigue estos pasos y tendrás un café de especialidad en casa</p>
+                    <div class="preparacion-steps">
+                        <div class="prep-step">
+                            <span class="prep-num">1</span>
+                            <div class="prep-content">
+                                <strong>🌡️ Temperatura ideal</strong>
+                                <span>Agua a 90-96°C, nunca hirviendo</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">2</span>
+                            <div class="prep-content">
+                                <strong>⚖️ Proporción exacta</strong>
+                                <span>2 cucharadas por cada 180ml de agua</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">3</span>
+                            <div class="prep-content">
+                                <strong>⏱️ Tiempo de reposo</strong>
+                                <span>Deja reposar 4 minutos para mejor extracción</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">4</span>
+                            <div class="prep-content">
+                                <strong>🫘 Molido justo</strong>
+                                <span>Muele justo antes de preparar para máximo aroma</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">5</span>
+                            <div class="prep-content">
+                                <strong>📦 Almacenamiento</strong>
+                                <span>Guarda en recipiente hermético, lugar fresco y oscuro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="preparacion-card">
+                    <div class="preparacion-card-top">
+                        <span class="preparacion-emoji">🍫</span>
+                        <h3>Chocolate Criollo</h3>
+                    </div>
+                    <p class="preparacion-desc">El chocolate tradicional cordobés como debe prepararse</p>
+                    <div class="preparacion-steps">
+                        <div class="prep-step">
+                            <span class="prep-num">1</span>
+                            <div class="prep-content">
+                                <strong>🥛 Disolución</strong>
+                                <span>Disuelve en leche caliente removiendo constantemente</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">2</span>
+                            <div class="prep-content">
+                                <strong>📐 Proporción</strong>
+                                <span>1 tableta (50g) por cada 250ml de leche</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">3</span>
+                            <div class="prep-content">
+                                <strong>🔥 Fuego bajo</strong>
+                                <span>Calienta a fuego bajo para evitar que se queme</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">4</span>
+                            <div class="prep-content">
+                                <strong>🌀 Espuma tradicional</strong>
+                                <span>Bate con molinillo para obtener la espuma tradicional</span>
+                            </div>
+                        </div>
+                        <div class="prep-step">
+                            <span class="prep-num">5</span>
+                            <div class="prep-content">
+                                <strong>🫓 Acompañamiento</strong>
+                                <span>Ideal con pan de yuca, almojábana o arepas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="preparacion-card preparacion-card-dark">
+                    <div class="preparacion-card-top">
+                        <span class="preparacion-emoji">🧊</span>
+                        <h3>Conservación</h3>
+                    </div>
+                    <p class="preparacion-desc">Mantén la frescura y el sabor de tus productos por más tiempo</p>
+                    <div class="preparacion-steps">
+                        <div class="prep-step prep-step-light">
+                            <span class="prep-num">📅</span>
+                            <div class="prep-content">
+                                <strong>Café en grano</strong>
+                                <span>Consume dentro de las primeras 3-4 semanas</span>
+                            </div>
+                        </div>
+                        <div class="prep-step prep-step-light">
+                            <span class="prep-num">📅</span>
+                            <div class="prep-content">
+                                <strong>Café molido</strong>
+                                <span>Ideal dentro de los primeros 10-14 días</span>
+                            </div>
+                        </div>
+                        <div class="prep-step prep-step-light">
+                            <span class="prep-num">🌡️</span>
+                            <div class="prep-content">
+                                <strong>Chocolate</strong>
+                                <span>Guarda en lugar fresco y seco, alejado del sol</span>
+                            </div>
+                        </div>
+                        <div class="prep-step prep-step-light">
+                            <span class="prep-num">🌡️</span>
+                            <div class="prep-content">
+                                <strong>Temperatura ideal</strong>
+                                <span>Entre 15-20°C para ambos productos</span>
+                            </div>
+                        </div>
+                        <div class="prep-step prep-step-light">
+                            <span class="prep-num">💧</span>
+                            <div class="prep-content">
+                                <strong>Humedad</strong>
+                                <span>Mantén alejado de fuentes de humedad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ENVÍOS Y PAGOS ========== -->
+    <section class="envios" id="envios">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">🚚 Envíos y Métodos de Pago</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Te lo llevamos a donde estés de la forma más cómoda</p>
+            
+            <div class="envios-grupos" data-aos="fade-up" data-aos-delay="200">
+                <div class="envios-grupo">
+                    <div class="grupo-header">
+                        <span class="grupo-icon">📦</span>
+                        <h3>Opciones de Envío</h3>
+                    </div>
+                    <div class="grupo-items">
+                        <div class="envio-item">
+                            <div class="envio-item-icon">🚚</div>
+                            <div>
+                                <h4>Envío a Domicilio</h4>
+                                <p>Entregas en Córdoba y municipios cercanos en 24-48 horas</p>
+                            </div>
+                        </div>
+                        <div class="envio-item envio-item-destacado">
+                            <div class="envio-item-icon">🎁</div>
+                            <div>
+                                <h4>Envío Gratis</h4>
+                                <p>En compras superiores a $50.000 COP</p>
+                                <span class="envio-tag">Ahorra $5.000</span>
+                            </div>
+                        </div>
+                        <div class="envio-item">
+                            <div class="envio-item-icon">🌎</div>
+                            <div>
+                                <h4>Envíos Internacionales</h4>
+                                <p>Realizamos envíos al extranjero. Contáctanos para costos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="envios-grupo">
+                    <div class="grupo-header">
+                        <span class="grupo-icon">💳</span>
+                        <h3>Métodos de Pago</h3>
+                    </div>
+                    <div class="grupo-items">
+                        <div class="envio-item">
+                            <div class="envio-item-icon">📱</div>
+                            <div>
+                                <h4>Nequi y Daviplata</h4>
+                                <p>Paga desde tu celular con transferencias inmediatas</p>
+                            </div>
+                        </div>
+                        <div class="envio-item">
+                            <div class="envio-item-icon">🏦</div>
+                            <div>
+                                <h4>Transferencia Bancaria</h4>
+                                <p>Te enviamos los datos de la cuenta por WhatsApp</p>
+                            </div>
+                        </div>
+                        <div class="envio-item">
+                            <div class="envio-item-icon">💵</div>
+                            <div>
+                                <h4>Contra Entrega</h4>
+                                <p>Paga al recibir tu pedido en Córdoba y zonas cercanas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="envios-cta" data-aos="fade-up" data-aos-delay="300">
+                <p>💬 ¿Dudas sobre envíos o pagos? Escríbenos y te respondemos en menos de 1 hora</p>
+                <a href="https://wa.me/573212215950" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Consultar
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CLIENTES SATISFECHOS ========== -->
+    <section class="clientes" id="clientes">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">💬 Lo Que Dicen Nuestros Clientes</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Miles de clientes satisfechos con la calidad de nuestros productos ⭐</p>
+            
+            <div class="clientes-stats" data-aos="fade-up" data-aos-delay="150">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Clientes Felices</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">⭐ 4.9</div>
+                    <div class="stat-label">Calificación Promedio</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1,200+</div>
+                    <div class="stat-label">Pedidos Entregados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Recomiendan</div>
+                </div>
+            </div>
+            
+            <div class="clientes-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="cliente-card">
+                    <div class="cliente-header">
+                        <div class="cliente-avatar">MR</div>
+                        <div class="cliente-info">
+                            <h4 class="cliente-nombre">María Rodríguez</h4>
+                            <span class="cliente-ciudad">📍 Bogotá, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="cliente-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="cliente-texto">"El café de La Greca es simplemente increíble. La tostión es perfecta y el sabor es muy auténtico. Ya lo compré varias veces y siempre me llega en excelentes condiciones. ¡Recomendado 100%!"</p>
+                    <div class="cliente-producto">☕ Café Tostión Media</div>
+                </div>
+
+                <div class="cliente-card cliente-destacado">
+                    <div class="cliente-badge-top">⭐ Opinión Destacada</div>
+                    <div class="cliente-header">
+                        <div class="cliente-avatar">CM</div>
+                        <div class="cliente-info">
+                            <h4 class="cliente-nombre">Carlos Mendez</h4>
+                            <span class="cliente-ciudad">📍 Medellín, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="cliente-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="cliente-texto">"El chocolate criollo tradicional de La Greca me transportó a mi infancia. El sabor auténtico, la textura, todo es perfecto. Finalmente encontré el chocolate que buscaba. ¡Muchas gracias!"</p>
+                    <div class="cliente-producto">🍫 Chocolate Criollo Tradicional</div>
+                </div>
+
+                <div class="cliente-card">
+                    <div class="cliente-header">
+                        <div class="cliente-avatar">LG</div>
+                        <div class="cliente-info">
+                            <h4 class="cliente-nombre">Laura Gómez</h4>
+                            <span class="cliente-ciudad">📍 Cali, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="cliente-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="cliente-texto">"Compré la tostión media para un regalo y quedó impresionado. Es evidente que cada producto está hecho con amor y dedicación. La presentación es muy elegante. ¡Perfecto para regalos!"</p>
+                    <div class="cliente-producto">☕ Café Tostión Media</div>
+                </div>
+
+                <div class="cliente-card">
+                    <div class="cliente-header">
+                        <div class="cliente-avatar">JP</div>
+                        <div class="cliente-info">
+                            <h4 class="cliente-nombre">Juan Pérez</h4>
+                            <span class="cliente-ciudad">📍 Cartagena, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="cliente-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="cliente-texto">"Pedí tanto el café como el chocolate y ambos superaron mis expectativas. La calidad es premium, el sabor es auténtico y el servicio es excelente. Definitivamente voy a ser cliente frecuente."</p>
+                    <div class="cliente-producto">☕ Café + 🍫 Chocolate</div>
+                </div>
+
+                <div class="cliente-card">
+                    <div class="cliente-header">
+                        <div class="cliente-avatar">SL</div>
+                        <div class="cliente-info">
+                            <h4 class="cliente-nombre">Sandra López</h4>
+                            <span class="cliente-ciudad">📍 Santa Marta, Colombia</span>
+                        </div>
+                    </div>
+                    <div class="cliente-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="cliente-texto">"La atención de La Greca fue excepcional. Hice una pregunta sobre el café tostión oscura y me respondieron muy rápido con información detallada. El producto es excelente. ¡Muy recomendable!"</p>
+                    <div class="cliente-producto">☕ Café Tostión Oscura</div>
+                </div>
+
+                <div class="cliente-card">
+                    <div class="cliente-header">
+                        <div class="cliente-avatar">PH</div>
+                        <div class="cliente-info">
+                            <h4 class="cliente-nombre">Pablo Hernández</h4>
+                            <span class="cliente-ciudad">📍 Miami, USA</span>
+                        </div>
+                    </div>
+                    <div class="cliente-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="cliente-texto">"Vivo en el extranjero y quería traer un regalo típico colombiano. El chocolate criollo fue perfecto. Mi familia quedó enamorada del sabor. Gracias La Greca por mantener viva nuestra tradición."</p>
+                    <div class="cliente-producto">🍫 Chocolate Criollo Tradicional</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">📞 Contacto</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">¿Preguntas? Estamos aquí para ayudarte 💚</p>
+            
+            <div class="contacto-content" data-aos="fade-up" data-aos-delay="200">
+                <form class="contacto-form" id="contactoForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="Tu número de WhatsApp">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="producto">Producto sobre el que deseas preguntar</label>
+                        <select id="producto" name="producto" required class="form-select">
+                            <option value="">Selecciona un producto...</option>
+                            <option value="Chocolate Criollo Tradicional">Chocolate Criollo Tradicional</option>
+                            <option value="Café Tostión Suave">Café Tostión Suave</option>
+                            <option value="Café Tostión Media">Café Tostión Media</option>
+                            <option value="Café Tostión Oscura">Café Tostión Oscura</option>
+                            <option value="Información General">Información General</option>
+                            <option value="Pedido a Granel">Pedido a Granel</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" required placeholder="Tu mensaje o pregunta" rows="5"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                    </button>
+                </form>
+                
+                <div class="contacto-info">
+                    <div class="info-item" data-aos="fade-left" data-aos-delay="300">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Córdoba, Colombia</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item" data-aos="fade-left" data-aos-delay="350">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>+57 321 2215950</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item" data-aos="fade-left" data-aos-delay="400">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario de Atención</h4>
+                            <p>Lunes a Domingo<br/>8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" data-aos="fade-left" data-aos-delay="450">
+                        <i class="fas fa-info-circle"></i>
+                        <div>
+                            <h4>Respuesta Rápida</h4>
+                            <p>Respondemos en menos de 1 hora</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">❓ Preguntas Frecuentes</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Encuentra respuestas a las dudas más comunes sobre nuestros productos</p>
+            
+            <div class="faq-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Los productos contienen aditivos o conservantes?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>No. Todos nuestros productos son 100% naturales sin aditivos, conservantes ni químicos dañinos. Solo utilizamos ingredientes autóctonos de Córdoba cuidadosamente seleccionados.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Cuál es la diferencia entre las tostiones de café?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p><strong>Tostión Suave:</strong> Sabor delicado con notas florales y frutales. Ideal para café filtrado.<br><strong>Tostión Media:</strong> Equilibrio perfecto entre sabor y cuerpo. Notas de chocolate y caramelo. Versátil para cualquier método.<br><strong>Tostión Oscura:</strong> Sabor intenso y robusto con notas profundas de chocolate y especia. Ideal para expreso.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿El café viene en grano o molido?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Puedes elegir el café en grano o molido según tu preferencia. El café en grano mantiene mejor sus propiedades aromáticas, pero el molido es más conveniente para preparar rápidamente.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Cuál es el tiempo de entrega?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Los tiempos de entrega dependen de tu ubicación. En Córdoba y municipios cercanos es en 24-48 horas. Para otras ciudades, nos coordinaremos contigo a través de WhatsApp para confirmar los detalles y costos de envío.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Cómo almacenar el café para mantener su frescura?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Guarda el café en un lugar fresco, seco y oscuro. La mejor opción es un recipiente hermético alejado del calor y la luz. En grano se mantiene fresco hasta 3-4 semanas. Molido, consume en los primeros 10-14 días para mejor sabor.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿El chocolate criollo puede consumirlo cualquier persona?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Nuestro chocolate criollo es apto para la mayoría de personas. Sin embargo, aquellos con alergia al cacao o a algunas especias deben consultar antes. El chocolate contiene cafeína natural del cacao, así que es recomendable no consumir en exceso antes de dormir.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Realizan envíos a otros países?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Sí, realizamos envíos internacionales. El costo dependerá del destino y peso del paquete. Contáctanos por WhatsApp para consultar disponibilidad y costos de envío a tu país.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Puedo hacer pedidos en volumen o al por mayor?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>¡Por supuesto! Ofrecemos precios especiales para pedidos en volumen. Si deseas comprar para negocios, cafeterías o emprendimientos, contáctanos por WhatsApp para coordinar precios y detalles.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Cuáles son los métodos de pago?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Aceptamos transferencias bancarias, depósitos a cuenta, pagos por Nequi y MercadoPago. Coordinaremos los detalles exactos a través de WhatsApp después de que hagas tu pedido.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-pregunta" onclick="toggleFAQ(this)">
+                        <h4>¿Qué hace especial al chocolate criollo de La Greca?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-respuesta">
+                        <p>Nuestro chocolate criollo es especial porque mantiene la receta tradicional ancestral de Córdoba. Usa cacao puro, panela sin refinación, y especias autóctonas como nuez moscada y clavo. No tiene aditivos y es elaborado artesanalmente con dedicación. Es una experiencia auténtica de la cultura cordobesa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-section footer-brand">
+                    <div class="footer-logo">
+                        <img src="img/logo.jpeg" alt="La Greca" class="footer-logo-img">
+                        <h4>La Greca</h4>
+                    </div>
+                    <p>Chocolate criollo y café artesanal premium de Córdoba, Colombia. 🇨🇴</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/573212215950" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-grid">
+                    <div class="footer-section">
+                        <h4>🏠 Navegación</h4>
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#sobre-nosotros">Nosotros</a></li>
+                            <li><a href="#proceso">Proceso</a></li>
+                            <li><a href="#beneficios">Beneficios</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>🛒 Productos</h4>
+                        <ul>
+                            <li><a href="#productos">Chocolate Criollo</a></li>
+                            <li><a href="#productos">Café Tostión Suave</a></li>
+                            <li><a href="#productos">Café Tostión Media</a></li>
+                            <li><a href="#productos">Café Tostión Oscura</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>📞 Soporte</h4>
+                        <ul>
+                            <li><a href="#region">Nuestra Región</a></li>
+                            <li><a href="#preparacion">Tips Preparación</a></li>
+                            <li><a href="#envios">Envíos y Pagos</a></li>
+                            <li><a href="#faq">Preguntas Frecuentes</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Greca. Todos los derechos reservados. Hecho con <i class="fas fa-heart"></i> en Colombia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
